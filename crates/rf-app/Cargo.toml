@@ -1,0 +1,15 @@
+[package]
+name = "rf-app"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "referee-forge"
+path = "src/main.rs"
+
+[dependencies]
+rf-core = { path = "../rf-core" }
+gpui-kit = "0.12"
+anyhow.workspace = true
+serde_json.workspace = true
+chrono.workspace = true

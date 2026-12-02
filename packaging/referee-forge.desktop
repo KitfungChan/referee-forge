@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Referee Forge
+GenericName=Adversarial peer review
+Comment=Pit a reviewer agent against an author agent to harden your paper
+Exec=referee-forge
+Icon=referee-forge
+Terminal=false
+Categories=Science;Education;Office;
+Keywords=paper;review;referee;LaTeX;LLM;agent;
+StartupWMClass=referee-forge

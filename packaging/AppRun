@@ -1,0 +1,10 @@
+#!/bin/sh
+# AppImage entry point. `referee-forge-cli` is also inside: run the AppImage
+# with `--cli ...` to use the headless runner instead of the window.
+HERE="$(dirname "$(readlink -f "$0")")"
+export LD_LIBRARY_PATH="$HERE/usr/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+if [ "$1" = "--cli" ]; then
+    shift
+    exec "$HERE/usr/bin/referee-forge-cli" "$@"
+fi
+exec "$HERE/usr/bin/referee-forge" "$@"
