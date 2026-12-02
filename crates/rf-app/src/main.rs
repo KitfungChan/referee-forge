@@ -9,6 +9,8 @@ mod widgets;
 use gpui_kit::*;
 
 fn main() {
+    // Desktop launchers don't pass the shell's PATH; find ~/.local/bin/claude etc.
+    rf_core::util::augment_path();
     gpui_kit::application()
         .with_assets(gpui_kit::assets::Assets)
         .run(move |cx| {
